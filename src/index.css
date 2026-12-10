@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --faij-bg: #F4F7FB;
+  --faij-surface: #FFFFFF;
+  --faij-surface-muted: #EAF0F8;
+  --faij-border: #D2DFEE;
+  --faij-text: #1D4ED8;
+  --faij-text-muted: #2563EB;
+  --faij-accent: #172554;
+  --faij-accent-hover: #1E3A8A;
+  --faij-accent-soft: #DCEAFE;
+  --faij-accent-fg: #93C5FD;
+  --faij-accent-border: #2563EB;
+}
+
+:root[data-theme="dark"] {
+  --faij-bg: #0B1210;
+  --faij-surface: #121D1A;
+  --faij-surface-muted: #192823;
+  --faij-border: #243730;
+  --faij-text: #7CC4FA;
+  --faij-text-muted: #53A8F5;
+  --faij-accent: #143352;
+  --faij-accent-hover: #1B446E;
+  --faij-accent-soft: #112A44;
+  --faij-accent-fg: #93C5FD;
+  --faij-accent-border: #3B82F6;
+}
+
+:root[data-theme="indigo"] {
+  --faij-bg: #F5F6FA;
+  --faij-surface: #FFFFFF;
+  --faij-surface-muted: #ECEEF7;
+  --faij-border: #D9DDF0;
+  --faij-text: #1E40AF;
+  --faij-text-muted: #2563EB;
+  --faij-accent: #172554;
+  --faij-accent-hover: #1E3A8A;
+  --faij-accent-soft: #E0E7FF;
+  --faij-accent-fg: #93C5FD;
+  --faij-accent-border: #3B82F6;
+}
+
+:root[data-theme="sand"] {
+  --faij-bg: #F8F6F2;
+  --faij-surface: #FFFFFF;
+  --faij-surface-muted: #EFECE5;
+  --faij-border: #E2DDD3;
+  --faij-text: #1D4ED8;
+  --faij-text-muted: #2563EB;
+  --faij-accent: #172554;
+  --faij-accent-hover: #1E3A8A;
+  --faij-accent-soft: #E4ECFA;
+  --faij-accent-fg: #93C5FD;
+  --faij-accent-border: #2563EB;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--faij-bg);
+    color: var(--faij-text);
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+    font-weight: 600;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    color: var(--faij-text);
+    font-weight: 500;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-weight: 500;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

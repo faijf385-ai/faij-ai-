@@ -1,0 +1,6 @@
+{
+  "name": "FAIJ HELP AI",
+  "description": "Multilingual AI Assistant, Voice Helper, Study & Creator Tools, Image Understanding, and Offline Utility Suite in Hindi, Hinglish, English, and Urdu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
